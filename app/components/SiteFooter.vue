@@ -50,7 +50,7 @@ const { public: configPublic } = useRuntimeConfig();
 const { siteIcp, version } = configPublic;
 
 const linkData = {
-  github: "https://github.com/CatsYezuan/site-status",
+  github: "https://github.com/CatsYezuan/raineko-status",
   home: "https://raineko.net",
   email: "mailto:3302716552@qq.com",
 };
